@@ -25,6 +25,12 @@ I build business software that connects day-to-day operations with dependable ba
 
 My professional background includes Software Engineering and IT Project Management at Z-Eight Tech. Today, I bring engineering and business operations together through git_gadget and Widget Innovation.
 
+| Role | Organization | Dates |
+| :--- | :--- | :--- |
+| Founder | git_gadget | January 2025–present |
+| IT Project Manager | Z-Eight Tech | June 2022–December 2024 |
+| Software Engineer | Z-Eight Tech | January–May 2022 |
+
 ## Work with me
 
 Open to remote software engineering and technical project management opportunities, custom business software engagements, and technology partnerships.
