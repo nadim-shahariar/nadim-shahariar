@@ -2,6 +2,8 @@
 
 <p align="center"><a href="https://kmnadimshahariar.widgetinnovation.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/k-m-nadim-shahariar-37b21a190/">LinkedIn</a> · <a href="https://www.widgetinnovation.com/">Widget Innovation</a></p>
 
+<p align="center"><strong><a href="https://nadim-shahariar.github.io/nadim-shahariar/">Explore the interactive engineering portfolio ↗</a></strong></p>
+
 ## Engineering that understands business
 
 I develop database-driven business applications and coordinate technical delivery, connecting software engineering with real retail and enterprise operations. My focus is Laravel, ERP, POS, inventory, digital commerce and dependable business workflows. Open to remote engineering, project leadership and software collaborations.
