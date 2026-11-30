@@ -1,40 +1,120 @@
-# K. M. Nadim Shahariar
-**Software Engineer & IT Project Manager**  
-Founder, **git_gadget** · Co-Founder, **Widget Innovation**  
-Chattogram, Bangladesh
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/profile/hero-mobile-static.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/hero-static.png">
+  <source media="(max-width: 600px)" srcset="assets/profile/hero-mobile.gif">
+  <img src="assets/profile/hero.gif" width="100%" alt="K. M. Nadim Shahariar — Software Engineer and IT Project Manager. Founder of git_gadget and Co-Founder of Widget Innovation. Understand, engineer, deliver.">
+</picture>
 
-I build business software that connects day-to-day operations with dependable backend systems. My work focuses on Laravel, ERP, point-of-sale systems, inventory, and digital commerce.
+<p align="center">
+  <a href="https://kmnadimshahariar.widgetinnovation.com/"><img src="assets/profile/portfolio.svg" height="42" alt="View my portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/k-m-nadim-shahariar-37b21a190/"><img src="assets/profile/linkedin.svg" height="42" alt="Connect with me on LinkedIn"></a>
+  &nbsp;
+  <a href="https://www.widgetinnovation.com/"><img src="assets/profile/business.svg" height="42" alt="Visit Widget Innovation"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/k-m-nadim-shahariar-37b21a190/) · [Portfolio](https://kmnadimshahariar.widgetinnovation.com/) · [Widget Innovation](https://www.widgetinnovation.com/)
+<p align="center"><strong>Backend engineering. Business understanding. Technical delivery.</strong><br>
+Based in Chattogram, Bangladesh · Open to remote roles and international collaboration</p>
 
-## Selected engineering work
+---
 
-| Project | Engineering focus | Status |
+### Turning everyday operations into dependable software.
+
+I’m **K. M. Nadim Shahariar**, a Software Engineer and IT Project Manager, **Founder of git_gadget** and **Co-Founder of Widget Innovation**.
+
+I work where business operations meet engineering: **Laravel applications, ERP, point-of-sale systems, inventory, and digital commerce**. My focus is practical workflows, clear data models, maintainable implementation, and traceable transactions.
+
+### Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 / MOBILE RETAIL**
+
+<h3><a href="https://github.com/nadim-shahariar/mobile_erp">Mobile Shop ERP ↗</a></h3>
+
+One physical handset. A traceable lifetime.
+
+IMEI inventory, POS, installment collections, branch transfers, and double-entry accounting — coordinated through transactional domain services.
+
+**PHP · Laravel · Livewire · SQL**
+
+**Status:** In development. Core workflows are implemented; later phases remain partial.
+
+[Explore repository](https://github.com/nadim-shahariar/mobile_erp) &nbsp; / &nbsp; [Read case study](case-studies/mobile-retail-erp.md)
+
+</td>
+<td width="50%" valign="top">
+
+**02 / VEHICLE PARTS**
+
+<h3><a href="https://github.com/nadim-shahariar/dubai_pos">Vehicle Parts POS ↗</a></h3>
+
+The right part. The exact stock variant.
+
+Fitment search, independent variant stock, permission-based cost visibility, customer credit, and VAT invoicing for the counter workflow.
+
+**PHP · Laravel · JavaScript · SQL**
+
+**Status:** Repository-documented implementation. Live deployment has not been verified.
+
+[Explore repository](https://github.com/nadim-shahariar/dubai_pos) &nbsp; / &nbsp; [Read case study](case-studies/vehicle-parts-pos.md)
+
+</td>
+</tr>
+</table>
+
+**Private work, presented responsibly** — [An anonymized eCommerce engineering case study](case-studies/private-ecommerce.md) covering catalog and checkout workflows, responsive storefronts, image delivery, and technical discovery.
+
+### My engineering toolkit
+
+| Build | Model & protect | Deliver |
 | :--- | :--- | :--- |
-| [Mobile Shop ERP](https://github.com/nadim-shahariar/mobile_erp) | Serialized IMEI inventory, POS, installments, branch transfers, and double-entry accounting | In development; core workflows implemented, with documented gaps |
-| [Vehicle Parts POS](https://github.com/nadim-shahariar/dubai_pos) | Vehicle-fitment search, independent variant stock, permission-based cost visibility, credit accounts, and VAT invoices | Implemented workflows documented in the repository; production deployment not asserted |
+| PHP · Laravel · Livewire | SQL · Database design | Git · GitHub |
+| JavaScript · Blade | Transactions · Decimal money | Requirements analysis |
+| ERP · POS · eCommerce | Role-based access · Audit trails | Planning · Documentation |
 
-[Explore the engineering case studies](case-studies/README.md)
+### How I approach the work
 
-## What I bring
+**Understand the operation** → map the business problem, users, and constraints.  
+**Engineer the workflow** → build clear models, enforce rules, and protect data.  
+**Deliver with context** → document the implementation, communicate scope, and make the next step clear.
 
-- **Backend engineering:** PHP, Laravel, Livewire, SQL, database design, transactional workflows, and role-based access.
-- **Business systems:** POS, inventory traceability, invoicing, receivables, and business process automation.
-- **Technical delivery:** requirements analysis, project planning, implementation, documentation, and stakeholder communication.
-- **Digital commerce:** storefront development, product catalogs, checkout flows, and technical SEO.
+<details>
+<summary><strong>Career & founder journey</strong></summary>
 
-My professional background includes Software Engineering and IT Project Management at Z-Eight Tech. Today, I bring engineering and business operations together through git_gadget and Widget Innovation.
+<br>
 
-| Role | Organization | Dates |
+| Role | Organization | Timeline |
 | :--- | :--- | :--- |
-| Founder | git_gadget | January 2025–present |
+| Founder & Software Engineer | git_gadget | January 2025–present |
+| Co-Founder | Widget Innovation | Current |
 | IT Project Manager | Z-Eight Tech | June 2022–December 2024 |
 | Software Engineer | Z-Eight Tech | January–May 2022 |
 
-## Work with me
+Promoted to IT Project Manager after five months as a Software Engineer. Today, I bring hands-on engineering and business operations together through git_gadget and Widget Innovation.
 
-Open to remote software engineering and technical project management opportunities, custom business software engagements, and technology partnerships.
+</details>
 
-For hiring or project enquiries, [connect on LinkedIn](https://www.linkedin.com/in/k-m-nadim-shahariar-37b21a190/) or [visit my portfolio](https://kmnadimshahariar.widgetinnovation.com/). Include your business problem, project scope, and expected timeline.
+<details>
+<summary><strong>Current direction</strong></summary>
 
-*Practical systems. Clear communication. Evidence-led delivery.*
+<br>
+
+Deepening my work in business process automation, retail software, and digital commerce. Exploring **AI-assisted development and intelligent business automation** as ongoing interests.
+
+</details>
+
+---
+
+### Let’s build something useful.
+
+**Hiring for a remote engineering or technical project management role?**  
+**Planning custom business software or a technology partnership?**
+
+[Start a conversation on LinkedIn ↗](https://www.linkedin.com/in/k-m-nadim-shahariar-37b21a190/) · [Explore my portfolio ↗](https://kmnadimshahariar.widgetinnovation.com/)
+
+Tell me about your business problem, scope, and expected timeline.
+
+<p align="center"><sub>Practical systems · Clear communication · Evidence-led delivery</sub></p>
