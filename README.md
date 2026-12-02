@@ -6,7 +6,7 @@
 
 ## Engineering that understands business
 
-I develop database-driven business applications and coordinate technical delivery, connecting software engineering with real retail and enterprise operations. My focus is Laravel, ERP, POS, inventory, digital commerce and dependable business workflows. Open to remote engineering, project leadership and software collaborations.
+I lead business software projects from requirements and feature planning through UI/UX direction, implementation and delivery. I collaborate with designers and developers and contribute hands-on coding and troubleshooting to solve technical problems. My focus is Laravel, ERP, POS, inventory, digital commerce and dependable business workflows. Open to remote engineering, project leadership and software collaborations.
 
 ## Capabilities
 
@@ -39,12 +39,14 @@ I develop database-driven business applications and coordinate technical deliver
 | Period | Milestone |
 | --- | --- |
 | 2017–2022 | B.Sc. in Computer Science and Engineering, International Islamic University Chittagong |
-| January 2023 | Joined Z Eight Tech as Backend Software Engineer; subsequently promoted to IT Project Manager |
+| January–May 2022 | Software Engineer, Z-Eight Tech |
+| June 2022–December 2024 | IT Project Manager, Z-Eight Tech |
 | June–September 2023 | Bali Arcade Parking initial development phase |
 | December 2023–September 2024 | JKA Bangladesh website and certificate system; delivered September 4 |
 | January–April and July–September 2024 | Bali Arcade Parking update phases |
 | August 4–September 9, 2024 | Cleaning & Service development and handover; team leadership |
-| Current | Founder of git_gadget; Co-Founder of Widget Innovation |
+| January 2025–present | Founder, git_gadget |
+| Current | Co-Founder, Widget Innovation |
 | November 2026 | Mobile ERP development and hosting, storefront SEO and performance, spreadsheet automation |
 
 ## Innovation & current direction
