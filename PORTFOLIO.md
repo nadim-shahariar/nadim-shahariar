@@ -55,7 +55,7 @@ Across team projects, my role combines requirements and feature planning, UI/UX 
 | Agriculture commerce | Product, order, review and investor-record modules | `wefarm` |
 | Second-hand marketplace | Listings, categories, brands and user/chat-related workflows | `old-market-ecommerce` |
 | Product landing interfaces | Focused product presentation and ordering interfaces | `singleproduct` |
-| Poultry accounting & inventory | Invoices, vouchers, customer ledgers and monthly dues; collaborative maintenance | `politry_pos` |
+| Poultry accounting & inventory | Invoices, vouchers, customer ledgers and monthly dues; collaborative maintenance | [Public source](https://github.com/nadim-shahariar/politry_pos) |
 | Parking operations | Entry/exit, tickets, occupancy, rates and access roles; related versions grouped | `parking`, `BaliArcadeParking`, `bugparking` |
 
 ### Existing platforms and archives
